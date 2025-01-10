@@ -95,3 +95,6 @@ If you have a moderator, they will likely be vastly out numbered during your wor
   1. [Understanding Actions](https://help.github.com/en/github/automating-your-workflow-with-github-actions/about-github-actions#core-concepts-for-github-actions)
   1. [Creating a workflow](https://help.github.com/en/github/automating-your-workflow-with-github-actions/configuring-a-workflow)
 
+### Major Contributions
+  > **Major Contribution by @aristarhh2**
+  1. The major contribution mentioned by @aristarhh2 in the commit 42ee0b011761ba6908f7014f3e24169a0d84c6b5 is now included in this section.
